@@ -1,0 +1,1 @@
+{"description":"Astral Age Sprint: One Minute of Star Magic — a program that writes one vertical MP4 (45s, 80s New Age space magic fantasy) entirely from its own generated visuals and sound.","license":"MIT","main":"main.ts","name":"astral-age-one-minute","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
